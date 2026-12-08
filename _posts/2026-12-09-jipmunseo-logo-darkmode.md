@@ -17,3 +17,4 @@ categories: [집문서]
 - 미확인: 실제 폰에서 탭 아이콘 표시, 삼성 인터넷 강제 다크 모드
 
 | ai-realestate-contract-explainer | 아래 탭 선택 표시를 은은한 노란색으로, 글자까지 감싸게 | 2b9e3ba |
+| ai-realestate-contract-explainer | 꼭 읽어 주세요 상자를 탭과 같은 노란색으로 | 41589ed |
