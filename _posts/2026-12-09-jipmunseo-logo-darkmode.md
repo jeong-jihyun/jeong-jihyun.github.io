@@ -19,3 +19,4 @@ categories: [집문서]
 | ai-realestate-contract-explainer | 아래 탭 선택 표시를 은은한 노란색으로, 글자까지 감싸게 | 2b9e3ba |
 | ai-realestate-contract-explainer | 꼭 읽어 주세요 상자를 탭과 같은 노란색으로 | 41589ed |
 | ai-realestate-contract-explainer | 캡처 이미지 붙여넣기(버튼·입력칸) 지원 | 1e0c872 |
+| ai-realestate-contract-explainer | 작은 캡처 OCR 개선(확대·빨간 표시 제거), 갑구·을구 제목 인식 강화 | 33fa58a |
