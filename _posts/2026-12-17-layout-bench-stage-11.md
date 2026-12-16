@@ -16,7 +16,7 @@ date: 2026-12-17 07:36:56 +0900
 
 | 저장소 | 바뀐 내용 | 커밋 |
 |---|---|---|
-| [framer-template-plugin-sales](https://github.com/jeong-jihyun/framer-template-plugin-sales) | 플러그인 설명·등록 화면, 업종별 추천 묶음, 가게 설정과 주문 관리, Framer 부품, 등록 방법 문서, 무료 플러그인 작업지시서 60개 | `b90480c` |
+| [framer-template-plugin-sales](https://github.com/jeong-jihyun/framer-template-plugin-sales) | 플러그인 설명·등록 화면, 업종별 추천 묶음, 가게 설정과 주문 관리, Framer 부품, 등록 방법 문서, 무료 플러그인 작업지시서 60개 | `990454f` |
 
 ## 보기
 
