@@ -9,6 +9,7 @@ date: 2026-12-23 09:59:52 +0900
 | 저장소 | 바뀐 내용 | 커밋 |
 |---|---|---|
 | [eat-first-expiry-tracker](https://github.com/jeong-jihyun/eat-first-expiry-tracker) | 알림 켜기와 끄기, 시험 알림, 아침 알림, 설계서 v2.2 | d64fc3e |
+| 같은 저장소 | 설계서 v2.3: 알림 화면·규칙·자료 구조 보충 | de4b662 |
 
 - 앱: [eat-first-app.vercel.app](https://eat-first-app.vercel.app)
 - 서버에는 알림 보낼 날짜와 기기 주소만 두고, 폰이 자기 기록을 읽어 알림 글을 적습니다.
