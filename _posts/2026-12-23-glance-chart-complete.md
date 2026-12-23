@@ -8,6 +8,10 @@ date: 2026-12-23 22:28:42 +0900
 
 써 보기: <https://glance-chart.vercel.app>
 
+아래는 한눈에서 게시한 차트를 이 글에 그대로 붙인 것입니다. 숫자는 예시입니다.
+
+<iframe src="https://glance-chart.vercel.app/e/YAAPby4uMtVR" title="월별 가입·탈퇴" width="100%" height="420" style="border:0;display:block;max-width:760px" loading="lazy"></iframe>
+
 | 저장소 | 바뀐 내용 | 커밋 |
 |---|---|---|
 | [ai-chart-embed-widget](https://github.com/jeong-jihyun/ai-chart-embed-widget) | 5단계: 볼 수 있는 사람, 허용할 사이트, 조회 수와 열린 곳, 데이터만 바꾸기 | f7a5094 |
