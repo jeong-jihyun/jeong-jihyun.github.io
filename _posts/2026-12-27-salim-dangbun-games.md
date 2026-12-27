@@ -11,7 +11,7 @@ date: 2026-12-27 21:32:09 +0900
 | 저장소 | 바뀐 내용 | 커밋 |
 |---|---|---|
 | [family-shopping-chores-planner](https://github.com/jeong-jihyun/family-shopping-chores-planner) | 사다리, 카드, 캡슐 뽑기 (main 반영) | a85c378 |
-| [personal-project-portfolio](https://github.com/jeong-jihyun/personal-project-portfolio) | 소개와 화면 사진 갱신 | 910a938 |
+| [personal-project-portfolio](https://github.com/jeong-jihyun/personal-project-portfolio) | 소개와 화면 사진 갱신 | c491e3a |
 
 - **사다리:** 시작하기 전에는 가려져 있고, 모두의 선이 함께 내려갑니다.
 - **카드:** 한 명씩 차례로 골라 '당첨'을 뒤집은 사람이 맡습니다.
